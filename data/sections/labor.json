@@ -1,7 +1,7 @@
 {
  "section": "labor",
  "title": "سوق العمل",
- "collected_at": "2026-11-28T00:32:47Z",
+ "collected_at": "2026-11-30T13:48:20Z",
  "ok": true,
  "available": 6,
  "total": 6,
@@ -19,7 +19,7 @@
    "z5": -0.32,
    "pct5": 47.5,
    "as_of": "2026-10-01",
-   "age_days": 58,
+   "age_days": 60,
    "state": "ok",
    "issues": [],
    "source_as_of": "2026-10-01",
@@ -74,7 +74,7 @@
    "z5": 0.47,
    "pct5": 66.7,
    "as_of": "2026-10-01",
-   "age_days": 58,
+   "age_days": 60,
    "state": "ok",
    "issues": [],
    "source_as_of": "2026-10-01",
@@ -129,7 +129,7 @@
    "z5": -2.17,
    "pct5": 0.8,
    "as_of": "2026-11-21",
-   "age_days": 7,
+   "age_days": 9,
    "state": "ok",
    "issues": [],
    "source_as_of": "2026-11-21",
@@ -197,7 +197,7 @@
    "z5": -0.31,
    "pct5": 25.3,
    "as_of": "2026-11-14",
-   "age_days": 14,
+   "age_days": 16,
    "state": "ok",
    "issues": [],
    "source_as_of": "2026-11-14",
@@ -265,10 +265,10 @@
    "z5": -0.7,
    "pct5": 41.0,
    "as_of": "2026-09-01",
-   "age_days": 88,
+   "age_days": 90,
    "state": "stale",
    "issues": [
-    "آخر قيمة عمرها 88 يوماً"
+    "آخر قيمة عمرها 90 يوماً"
    ],
    "source_as_of": "2026-09-01",
    "unavailable": null,
@@ -322,7 +322,7 @@
    "z5": -1.68,
    "pct5": 3.3,
    "as_of": "2026-10-01",
-   "age_days": 58,
+   "age_days": 60,
    "state": "ok",
    "issues": [],
    "source_as_of": "2026-10-01",
@@ -478,6 +478,6 @@
   }
  ],
  "data_quality": [
-  "JTSJOL: آخر قيمة عمرها 88 يوماً"
+  "JTSJOL: آخر قيمة عمرها 90 يوماً"
  ]
 }
