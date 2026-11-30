@@ -1,7 +1,7 @@
 {
  "section": "financial",
  "title": "الأوضاع المالية",
- "collected_at": "2026-11-30T13:48:20Z",
+ "collected_at": "2026-11-30T17:02:02Z",
  "ok": true,
  "available": 9,
  "total": 9,
@@ -154,24 +154,20 @@
    "freq": "D",
    "transform": "level",
    "unit": "%",
-   "last": 3.77,
+   "last": 3.68,
    "prev": 3.77,
-   "change": 0.0,
-   "z5": 2.16,
-   "pct5": 96.8,
-   "as_of": "2026-11-26",
-   "age_days": 4,
+   "change": -0.09,
+   "z5": 1.91,
+   "pct5": 95.4,
+   "as_of": "2026-11-27",
+   "age_days": 3,
    "state": "ok",
    "issues": [],
-   "source_as_of": "2026-11-26",
+   "source_as_of": "2026-11-27",
    "unavailable": null,
    "momentum": null,
    "revisions": [],
    "recent": [
-    [
-     "2026-11-17",
-     3.43
-    ],
     [
      "2026-11-18",
      3.47
@@ -199,6 +195,10 @@
     [
      "2026-11-26",
      3.77
+    ],
+    [
+     "2026-11-27",
+     3.68
     ]
    ]
   },
@@ -209,24 +209,20 @@
    "freq": "D",
    "transform": "level",
    "unit": "",
-   "last": 26.8,
-   "prev": 28.29,
-   "change": -1.49,
-   "z5": 1.43,
-   "pct5": 89.5,
-   "as_of": "2026-11-26",
-   "age_days": 4,
+   "last": 23.81,
+   "prev": 26.8,
+   "change": -2.99,
+   "z5": 0.87,
+   "pct5": 81.8,
+   "as_of": "2026-11-27",
+   "age_days": 3,
    "state": "ok",
    "issues": [],
-   "source_as_of": "2026-11-26",
+   "source_as_of": "2026-11-27",
    "unavailable": null,
    "momentum": null,
    "revisions": [],
    "recent": [
-    [
-     "2026-11-17",
-     25.46
-    ],
     [
      "2026-11-18",
      24.56
@@ -254,6 +250,10 @@
     [
      "2026-11-26",
      26.8
+    ],
+    [
+     "2026-11-27",
+     23.81
     ]
    ]
   },
@@ -537,16 +537,16 @@
   {
    "key": "hy",
    "title": "فارق High Yield",
-   "value": "3.77%",
+   "value": "3.68%",
    "detail": "هدوء ائتماني",
    "tone": "ok"
   },
   {
    "key": "vix",
    "title": "مؤشر VIX",
-   "value": "26.8",
-   "detail": "خوف مرتفع (فوق 25)",
-   "tone": "bad"
+   "value": "23.8",
+   "detail": "توتر (20-25)",
+   "tone": "warn"
   }
  ],
  "released_today_not_in_platform_data": [],
@@ -579,21 +579,21 @@
     "id": "BAMLH0A0HYM2",
     "kind": "new_observation",
     "prev": 3.2,
-    "now": 3.77,
+    "now": 3.68,
     "prev_as_of": "2026-11-12",
-    "now_as_of": "2026-11-26",
+    "now_as_of": "2026-11-27",
     "pct5_prev": 72.4,
-    "pct5_now": 96.8
+    "pct5_now": 95.4
    },
    {
     "id": "VIXCLS",
     "kind": "new_observation",
     "prev": 18.7,
-    "now": 26.8,
+    "now": 23.81,
     "prev_as_of": "2026-11-12",
-    "now_as_of": "2026-11-26",
+    "now_as_of": "2026-11-27",
     "pct5_prev": 58.1,
-    "pct5_now": 89.5
+    "pct5_now": 81.8
    },
    {
     "id": "DTWEXBGS",
