@@ -1,7 +1,7 @@
 {
  "section": "labor",
  "title": "سوق العمل",
- "collected_at": "2026-12-01T13:43:51Z",
+ "collected_at": "2026-12-01T17:08:12Z",
  "ok": true,
  "available": 6,
  "total": 6,
@@ -259,26 +259,27 @@
    "freq": "M",
    "transform": "level",
    "unit": "ألف",
-   "last": 7523.0,
-   "prev": 7190.0,
-   "change": 333.0,
-   "z5": -0.7,
-   "pct5": 41.0,
-   "as_of": "2026-09-01",
-   "age_days": 91,
-   "state": "stale",
-   "issues": [
-    "آخر قيمة عمرها 91 يوماً"
-   ],
-   "source_as_of": "2026-09-01",
+   "last": 7739.0,
+   "prev": 7525.0,
+   "change": 214.0,
+   "z5": -0.55,
+   "pct5": 49.2,
+   "as_of": "2026-10-01",
+   "age_days": 61,
+   "state": "ok",
+   "issues": [],
+   "source_as_of": "2026-10-01",
    "unavailable": null,
    "momentum": null,
-   "revisions": [],
+   "revisions": [
+    {
+     "detected_utc": "2026-12-01T17:08:19Z",
+     "date": "2026-09-01",
+     "old": 7523.0,
+     "new": 7525.0
+    }
+   ],
    "recent": [
-    [
-     "2026-02-01",
-     6922.0
-    ],
     [
      "2026-03-01",
      6887.0
@@ -305,7 +306,11 @@
     ],
     [
      "2026-09-01",
-     7523.0
+     7525.0
+    ],
+    [
+     "2026-10-01",
+     7739.0
     ]
    ]
   },
@@ -408,9 +413,13 @@
    },
    {
     "id": "JTSJOL",
-    "kind": "state_change",
-    "from": "ok",
-    "to": "stale"
+    "kind": "new_observation",
+    "prev": 7523.0,
+    "now": 7739.0,
+    "prev_as_of": "2026-09-01",
+    "now_as_of": "2026-10-01",
+    "pct5_prev": 41.0,
+    "pct5_now": 49.2
    },
    {
     "kind": "revision",
@@ -443,6 +452,14 @@
     "date": "2026-11-07",
     "old": 1763000.0,
     "new": 1792000.0
+   },
+   {
+    "kind": "revision",
+    "id": "JTSJOL",
+    "detected_utc": "2026-12-01T17:08:19Z",
+    "date": "2026-09-01",
+    "old": 7523.0,
+    "new": 7525.0
    }
   ],
   "unchanged_count": 3
@@ -475,9 +492,14 @@
    "date": "2026-11-07",
    "old": 1763000.0,
    "new": 1792000.0
+  },
+  {
+   "id": "JTSJOL",
+   "detected_utc": "2026-12-01T17:08:19Z",
+   "date": "2026-09-01",
+   "old": 7523.0,
+   "new": 7525.0
   }
  ],
- "data_quality": [
-  "JTSJOL: آخر قيمة عمرها 91 يوماً"
- ]
+ "data_quality": []
 }

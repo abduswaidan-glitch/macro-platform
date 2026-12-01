@@ -1,7 +1,7 @@
 {
  "section": "markets",
  "title": "Market Gates",
- "collected_at": "2026-12-01T13:43:51Z",
+ "collected_at": "2026-12-01T17:08:12Z",
  "ok": true,
  "relative_performance": {
   "as_of": "2026-11-30",
@@ -22,11 +22,11 @@
   {
    "key": "vix",
    "title": "بوابة VIX",
-   "value": "23.8",
+   "value": "22.0",
    "detail": "منطقة توتر: حذر في الحجم",
    "extra": "الحدود 20 / 25",
    "tone": "warn",
-   "as_of": "2026-11-27"
+   "as_of": "2026-11-30"
   },
   {
    "key": "real10",
@@ -58,11 +58,11 @@
   {
    "key": "credit",
    "title": "الائتمان (High Yield OAS)",
-   "value": "3.68%",
+   "value": "3.60%",
    "detail": "لا ضغط ائتماني",
    "extra": "الحد 5.0%",
    "tone": "ok",
-   "as_of": "2026-11-27"
+   "as_of": "2026-11-30"
   }
  ],
  "limit_levels": {
