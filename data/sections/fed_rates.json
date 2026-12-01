@@ -1,7 +1,7 @@
 {
  "section": "fed_rates",
  "title": "الفيدرالي والفائدة",
- "collected_at": "2026-11-30T17:02:02Z",
+ "collected_at": "2026-12-01T01:49:49Z",
  "ok": true,
  "available": 7,
  "total": 7,
@@ -18,19 +18,15 @@
    "change": 0.0,
    "z5": -0.0,
    "pct5": 41.8,
-   "as_of": "2026-11-26",
+   "as_of": "2026-11-27",
    "age_days": 4,
    "state": "ok",
    "issues": [],
-   "source_as_of": "2026-11-26",
+   "source_as_of": "2026-11-27",
    "unavailable": null,
    "momentum": null,
    "revisions": [],
    "recent": [
-    [
-     "2026-11-19",
-     3.88
-    ],
     [
      "2026-11-20",
      3.88
@@ -58,6 +54,10 @@
     [
      "2026-11-26",
      3.88
+    ],
+    [
+     "2026-11-27",
+     3.88
     ]
    ]
   },
@@ -68,24 +68,20 @@
    "freq": "D",
    "transform": "level",
    "unit": "%",
-   "last": 4.61,
-   "prev": 4.63,
-   "change": -0.02,
-   "z5": 0.76,
-   "pct5": 78.6,
-   "as_of": "2026-11-25",
-   "age_days": 5,
+   "last": 4.69,
+   "prev": 4.61,
+   "change": 0.08,
+   "z5": 0.84,
+   "pct5": 82.3,
+   "as_of": "2026-11-27",
+   "age_days": 4,
    "state": "ok",
    "issues": [],
-   "source_as_of": "2026-11-25",
+   "source_as_of": "2026-11-27",
    "unavailable": null,
    "momentum": null,
    "revisions": [],
    "recent": [
-    [
-     "2026-11-16",
-     4.83
-    ],
     [
      "2026-11-17",
      4.8
@@ -113,6 +109,10 @@
     [
      "2026-11-25",
      4.61
+    ],
+    [
+     "2026-11-27",
+     4.69
     ]
    ]
   },
@@ -123,24 +123,20 @@
    "freq": "D",
    "transform": "level",
    "unit": "%",
-   "last": 4.85,
-   "prev": 4.91,
-   "change": -0.06,
-   "z5": 1.18,
-   "pct5": 95.3,
-   "as_of": "2026-11-25",
-   "age_days": 5,
+   "last": 4.94,
+   "prev": 4.85,
+   "change": 0.09,
+   "z5": 1.29,
+   "pct5": 96.5,
+   "as_of": "2026-11-27",
+   "age_days": 4,
    "state": "ok",
    "issues": [],
-   "source_as_of": "2026-11-25",
+   "source_as_of": "2026-11-27",
    "unavailable": null,
    "momentum": null,
    "revisions": [],
    "recent": [
-    [
-     "2026-11-16",
-     5.12
-    ],
     [
      "2026-11-17",
      5.1
@@ -168,6 +164,10 @@
     [
      "2026-11-25",
      4.85
+    ],
+    [
+     "2026-11-27",
+     4.94
     ]
    ]
   },
@@ -178,24 +178,20 @@
    "freq": "D",
    "transform": "level",
    "unit": "%",
-   "last": 0.25,
-   "prev": 0.24,
-   "change": 0.01,
-   "z5": 0.44,
-   "pct5": 55.5,
-   "as_of": "2026-11-27",
-   "age_days": 3,
+   "last": 0.19,
+   "prev": 0.25,
+   "change": -0.06,
+   "z5": 0.32,
+   "pct5": 51.9,
+   "as_of": "2026-11-30",
+   "age_days": 1,
    "state": "ok",
    "issues": [],
-   "source_as_of": "2026-11-27",
+   "source_as_of": "2026-11-30",
    "unavailable": null,
    "momentum": null,
    "revisions": [],
    "recent": [
-    [
-     "2026-11-17",
-     0.3
-    ],
     [
      "2026-11-18",
      0.27
@@ -223,6 +219,10 @@
     [
      "2026-11-27",
      0.25
+    ],
+    [
+     "2026-11-30",
+     0.19
     ]
    ]
   },
@@ -233,24 +233,20 @@
    "freq": "D",
    "transform": "level",
    "unit": "%",
-   "last": 2.73,
-   "prev": 2.79,
-   "change": -0.06,
-   "z5": 1.34,
-   "pct5": 97.6,
-   "as_of": "2026-11-25",
-   "age_days": 5,
+   "last": 2.79,
+   "prev": 2.73,
+   "change": 0.06,
+   "z5": 1.41,
+   "pct5": 98.3,
+   "as_of": "2026-11-27",
+   "age_days": 4,
    "state": "ok",
    "issues": [],
-   "source_as_of": "2026-11-25",
+   "source_as_of": "2026-11-27",
    "unavailable": null,
    "momentum": null,
    "revisions": [],
    "recent": [
-    [
-     "2026-11-16",
-     2.92
-    ],
     [
      "2026-11-17",
      2.89
@@ -278,6 +274,10 @@
     [
      "2026-11-25",
      2.73
+    ],
+    [
+     "2026-11-27",
+     2.79
     ]
    ]
   },
@@ -289,23 +289,19 @@
    "transform": "level",
    "unit": "%",
    "last": 2.15,
-   "prev": 2.12,
-   "change": 0.03,
+   "prev": 2.15,
+   "change": 0.0,
    "z5": -1.33,
    "pct5": 3.8,
-   "as_of": "2026-11-27",
-   "age_days": 3,
+   "as_of": "2026-11-30",
+   "age_days": 1,
    "state": "ok",
    "issues": [],
-   "source_as_of": "2026-11-27",
+   "source_as_of": "2026-11-30",
    "unavailable": null,
    "momentum": null,
    "revisions": [],
    "recent": [
-    [
-     "2026-11-17",
-     2.21
-    ],
     [
      "2026-11-18",
      2.19
@@ -333,6 +329,10 @@
     [
      "2026-11-27",
      2.15
+    ],
+    [
+     "2026-11-30",
+     2.15
     ]
    ]
   },
@@ -349,7 +349,7 @@
    "z5": 0.95,
    "pct5": 93.1,
    "as_of": "2026-11-25",
-   "age_days": 5,
+   "age_days": 6,
    "state": "ok",
    "issues": [],
    "source_as_of": "2026-11-25",
@@ -396,14 +396,14 @@
   {
    "key": "curve",
    "title": "منحنى العائد 10Y-2Y",
-   "value": "+0.25%",
+   "value": "+0.19%",
    "detail": "طبيعي (Normal)",
    "tone": "ok"
   },
   {
    "key": "real10",
    "title": "العائد الحقيقي 10Y",
-   "value": "2.73%",
+   "value": "2.79%",
    "detail": "تشديد نقدي حقيقي (أعلى من 2%)",
    "tone": "warn"
   },
@@ -427,7 +427,7 @@
     "prev": 3.88,
     "now": 3.88,
     "prev_as_of": "2026-11-12",
-    "now_as_of": "2026-11-26",
+    "now_as_of": "2026-11-27",
     "pct5_prev": 41.8,
     "pct5_now": 41.8
    },
@@ -435,41 +435,41 @@
     "id": "DGS2",
     "kind": "new_observation",
     "prev": 4.86,
-    "now": 4.61,
+    "now": 4.69,
     "prev_as_of": "2026-11-12",
-    "now_as_of": "2026-11-25",
+    "now_as_of": "2026-11-27",
     "pct5_prev": 90.7,
-    "pct5_now": 78.6
+    "pct5_now": 82.3
    },
    {
     "id": "DGS10",
     "kind": "new_observation",
     "prev": 5.1,
-    "now": 4.85,
+    "now": 4.94,
     "prev_as_of": "2026-11-12",
-    "now_as_of": "2026-11-25",
+    "now_as_of": "2026-11-27",
     "pct5_prev": 98.6,
-    "pct5_now": 95.3
+    "pct5_now": 96.5
    },
    {
     "id": "T10Y2Y",
     "kind": "new_observation",
     "prev": 0.27,
-    "now": 0.25,
+    "now": 0.19,
     "prev_as_of": "2026-11-13",
-    "now_as_of": "2026-11-27",
+    "now_as_of": "2026-11-30",
     "pct5_prev": 57.2,
-    "pct5_now": 55.5
+    "pct5_now": 51.9
    },
    {
     "id": "DFII10",
     "kind": "new_observation",
     "prev": 2.86,
-    "now": 2.73,
+    "now": 2.79,
     "prev_as_of": "2026-11-12",
-    "now_as_of": "2026-11-25",
+    "now_as_of": "2026-11-27",
     "pct5_prev": 99.1,
-    "pct5_now": 97.6
+    "pct5_now": 98.3
    },
    {
     "id": "T10YIE",
@@ -477,7 +477,7 @@
     "prev": 2.24,
     "now": 2.15,
     "prev_as_of": "2026-11-13",
-    "now_as_of": "2026-11-27",
+    "now_as_of": "2026-11-30",
     "pct5_prev": 19.1,
     "pct5_now": 3.8
    },

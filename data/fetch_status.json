@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-11-30T17:02:02Z",
+ "fetched_utc": "2026-12-01T01:49:49Z",
  "series": {
   "GDPC1": {
    "state": "ok",
@@ -218,37 +218,37 @@
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-11-28T00:32:47Z"
+   "last_new_obs_utc": "2026-12-01T01:49:49Z"
   },
   "DGS2": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-11-28T00:32:47Z"
+   "last_new_obs_utc": "2026-12-01T01:49:49Z"
   },
   "DGS10": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-11-28T00:32:47Z"
+   "last_new_obs_utc": "2026-12-01T01:49:49Z"
   },
   "T10Y2Y": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-11-28T00:32:47Z"
+   "last_new_obs_utc": "2026-12-01T01:49:49Z"
   },
   "DFII10": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-11-28T00:32:47Z"
+   "last_new_obs_utc": "2026-12-01T01:49:49Z"
   },
   "T10YIE": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-11-28T00:32:47Z"
+   "last_new_obs_utc": "2026-12-01T01:49:49Z"
   },
   "MORTGAGE30US": {
    "state": "ok",
@@ -321,7 +321,7 @@
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-11-23T23:47:28Z"
+   "last_new_obs_utc": "2026-12-01T01:49:49Z"
   },
   "DCOILWTICO": {
    "state": "ok",
@@ -333,31 +333,31 @@
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-11-20T23:04:48Z"
+   "last_new_obs_utc": "2026-12-01T01:49:49Z"
   },
   "COT_DX_LEV": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-11-20T23:04:48Z"
+   "last_new_obs_utc": "2026-12-01T01:49:49Z"
   },
   "COT_DX_AM": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-11-20T23:04:48Z"
+   "last_new_obs_utc": "2026-12-01T01:49:49Z"
   },
   "NASDAQ100": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-11-30T17:02:02Z"
+   "last_new_obs_utc": "2026-12-01T01:49:49Z"
   },
   "SP500": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-11-30T17:02:02Z"
+   "last_new_obs_utc": "2026-12-01T01:49:49Z"
   }
  },
  "extra_warnings": []

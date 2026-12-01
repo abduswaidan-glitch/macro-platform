@@ -1,7 +1,7 @@
 {
  "section": "financial",
  "title": "الأوضاع المالية",
- "collected_at": "2026-11-30T17:02:02Z",
+ "collected_at": "2026-12-01T01:49:49Z",
  "ok": true,
  "available": 9,
  "total": 9,
@@ -19,7 +19,7 @@
    "z5": 0.71,
    "pct5": 86.9,
    "as_of": "2026-10-01",
-   "age_days": 60,
+   "age_days": 61,
    "state": "ok",
    "issues": [],
    "source_as_of": "2026-10-01",
@@ -105,7 +105,7 @@
    "z5": -0.95,
    "pct5": 25.3,
    "as_of": "2026-11-25",
-   "age_days": 5,
+   "age_days": 6,
    "state": "ok",
    "issues": [],
    "source_as_of": "2026-11-25",
@@ -160,7 +160,7 @@
    "z5": 1.91,
    "pct5": 95.4,
    "as_of": "2026-11-27",
-   "age_days": 3,
+   "age_days": 4,
    "state": "ok",
    "issues": [],
    "source_as_of": "2026-11-27",
@@ -215,7 +215,7 @@
    "z5": 0.87,
    "pct5": 81.8,
    "as_of": "2026-11-27",
-   "age_days": 3,
+   "age_days": 4,
    "state": "ok",
    "issues": [],
    "source_as_of": "2026-11-27",
@@ -264,36 +264,20 @@
    "freq": "D",
    "transform": "level",
    "unit": "",
-   "last": 123.5978,
-   "prev": 123.5253,
-   "change": 0.0725,
-   "z5": 0.79,
-   "pct5": 82.7,
-   "as_of": "2026-11-20",
-   "age_days": 10,
+   "last": 123.9881,
+   "prev": 124.1034,
+   "change": -0.1153,
+   "z5": 0.91,
+   "pct5": 85.1,
+   "as_of": "2026-11-27",
+   "age_days": 4,
    "state": "ok",
    "issues": [],
-   "source_as_of": "2026-11-20",
+   "source_as_of": "2026-11-27",
    "unavailable": null,
    "momentum": null,
    "revisions": [],
    "recent": [
-    [
-     "2026-11-10",
-     122.1143
-    ],
-    [
-     "2026-11-12",
-     122.5433
-    ],
-    [
-     "2026-11-13",
-     122.6503
-    ],
-    [
-     "2026-11-16",
-     122.8617
-    ],
     [
      "2026-11-17",
      122.6097
@@ -309,6 +293,22 @@
     [
      "2026-11-20",
      123.5978
+    ],
+    [
+     "2026-11-23",
+     124.0404
+    ],
+    [
+     "2026-11-24",
+     123.9998
+    ],
+    [
+     "2026-11-25",
+     124.1034
+    ],
+    [
+     "2026-11-27",
+     123.9881
     ]
    ]
   },
@@ -325,7 +325,7 @@
    "z5": 0.16,
    "pct5": 63.4,
    "as_of": "2026-11-24",
-   "age_days": 6,
+   "age_days": 7,
    "state": "ok",
    "issues": [],
    "source_as_of": "2026-11-24",
@@ -374,24 +374,20 @@
    "freq": "W",
    "transform": "level",
    "unit": "عقد",
-   "last": 13345.0,
-   "prev": 13813.0,
-   "change": -468.0,
-   "z5": 0.09,
-   "pct5": 55.6,
-   "as_of": "2026-11-17",
-   "age_days": 13,
+   "last": 13151.0,
+   "prev": 13345.0,
+   "change": -194.0,
+   "z5": 0.08,
+   "pct5": 54.0,
+   "as_of": "2026-11-24",
+   "age_days": 7,
    "state": "ok",
    "issues": [],
-   "source_as_of": "2026-11-17",
+   "source_as_of": "2026-11-24",
    "unavailable": null,
    "momentum": null,
    "revisions": [],
    "recent": [
-    [
-     "2026-09-29",
-     11881.0
-    ],
     [
      "2026-10-06",
      12011.0
@@ -419,6 +415,10 @@
     [
      "2026-11-17",
      13345.0
+    ],
+    [
+     "2026-11-24",
+     13151.0
     ]
    ]
   },
@@ -429,24 +429,20 @@
    "freq": "W",
    "transform": "level",
    "unit": "عقد",
-   "last": -1251.0,
-   "prev": 2850.0,
-   "change": -4101.0,
-   "z5": 0.07,
-   "pct5": 50.6,
-   "as_of": "2026-11-17",
-   "age_days": 13,
+   "last": -565.0,
+   "prev": -1251.0,
+   "change": 686.0,
+   "z5": 0.15,
+   "pct5": 51.3,
+   "as_of": "2026-11-24",
+   "age_days": 7,
    "state": "ok",
    "issues": [],
-   "source_as_of": "2026-11-17",
+   "source_as_of": "2026-11-24",
    "unavailable": null,
    "momentum": null,
    "revisions": [],
    "recent": [
-    [
-     "2026-09-29",
-     361.0
-    ],
     [
      "2026-10-06",
      864.0
@@ -474,6 +470,10 @@
     [
      "2026-11-17",
      -1251.0
+    ],
+    [
+     "2026-11-24",
+     -565.0
     ]
    ]
   },
@@ -484,24 +484,20 @@
    "freq": "W",
    "transform": "level",
    "unit": "عقد",
-   "last": 18828.0,
-   "prev": 16444.0,
-   "change": 2384.0,
-   "z5": 0.66,
-   "pct5": 75.5,
-   "as_of": "2026-11-17",
-   "age_days": 13,
+   "last": 18381.0,
+   "prev": 18828.0,
+   "change": -447.0,
+   "z5": 0.61,
+   "pct5": 73.6,
+   "as_of": "2026-11-24",
+   "age_days": 7,
    "state": "ok",
    "issues": [],
-   "source_as_of": "2026-11-17",
+   "source_as_of": "2026-11-24",
    "unavailable": null,
    "momentum": null,
    "revisions": [],
    "recent": [
-    [
-     "2026-09-29",
-     18007.0
-    ],
     [
      "2026-10-06",
      19096.0
@@ -529,6 +525,10 @@
     [
      "2026-11-17",
      18828.0
+    ],
+    [
+     "2026-11-24",
+     18381.0
     ]
    ]
   }
@@ -599,11 +599,11 @@
     "id": "DTWEXBGS",
     "kind": "new_observation",
     "prev": 121.88,
-    "now": 123.5978,
+    "now": 123.9881,
     "prev_as_of": "2026-11-06",
-    "now_as_of": "2026-11-20",
+    "now_as_of": "2026-11-27",
     "pct5_prev": 68.2,
-    "pct5_now": 82.7
+    "pct5_now": 85.1
    },
    {
     "id": "DCOILWTICO",
@@ -619,31 +619,31 @@
     "id": "COT_DX_NC",
     "kind": "new_observation",
     "prev": 14190.0,
-    "now": 13345.0,
+    "now": 13151.0,
     "prev_as_of": "2026-11-03",
-    "now_as_of": "2026-11-17",
+    "now_as_of": "2026-11-24",
     "pct5_prev": 57.9,
-    "pct5_now": 55.6
+    "pct5_now": 54.0
    },
    {
     "id": "COT_DX_LEV",
     "kind": "new_observation",
     "prev": 3311.0,
-    "now": -1251.0,
+    "now": -565.0,
     "prev_as_of": "2026-11-03",
-    "now_as_of": "2026-11-17",
+    "now_as_of": "2026-11-24",
     "pct5_prev": 72.8,
-    "pct5_now": 50.6
+    "pct5_now": 51.3
    },
    {
     "id": "COT_DX_AM",
     "kind": "new_observation",
     "prev": 16820.0,
-    "now": 18828.0,
+    "now": 18381.0,
     "prev_as_of": "2026-11-03",
-    "now_as_of": "2026-11-17",
+    "now_as_of": "2026-11-24",
     "pct5_prev": 63.6,
-    "pct5_now": 75.5
+    "pct5_now": 73.6
    },
    {
     "kind": "revision",
