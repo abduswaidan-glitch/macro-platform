@@ -43,7 +43,14 @@
     "prob": 42,
     "start": "2026-11-13",
     "end": "2026-11-30",
-    "check_result": null
+    "check_result": {
+     "scorable": true,
+     "nq_minus_spx_pct": -0.274,
+     "nq_outperformed": false,
+     "from": "2026-11-13",
+     "to": "2026-11-30",
+     "brier": 0.1764
+    }
    }
   }
  ]
