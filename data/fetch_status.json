@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-02T14:26:08Z",
+ "fetched_utc": "2026-12-02T17:04:20Z",
  "series": {
   "GDPC1": {
    "state": "ok",
@@ -316,13 +316,13 @@
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-01T17:08:12Z"
+   "last_new_obs_utc": "2026-12-02T17:04:20Z"
   },
   "VIXCLS": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-01T17:08:12Z"
+   "last_new_obs_utc": "2026-12-02T17:04:20Z"
   },
   "DTWEXBGS": {
    "state": "ok",
@@ -358,13 +358,13 @@
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-02T14:26:08Z"
+   "last_new_obs_utc": "2026-12-02T17:04:20Z"
   },
   "SP500": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-02T14:26:08Z"
+   "last_new_obs_utc": "2026-12-02T17:04:20Z"
   }
  },
  "extra_warnings": []

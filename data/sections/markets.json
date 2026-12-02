@@ -1,13 +1,13 @@
 {
  "section": "markets",
  "title": "Market Gates",
- "collected_at": "2026-12-02T14:26:08Z",
+ "collected_at": "2026-12-02T17:04:20Z",
  "ok": true,
  "relative_performance": {
-  "as_of": "2026-11-30",
-  "d5": 1.742,
-  "d10": -0.282,
-  "d20": -1.593
+  "as_of": "2026-12-01",
+  "d5": 0.586,
+  "d10": 1.37,
+  "d20": 0.157
  },
  "nq_limits": [
   {
@@ -22,11 +22,11 @@
   {
    "key": "vix",
    "title": "بوابة VIX",
-   "value": "22.0",
-   "detail": "منطقة توتر: حذر في الحجم",
+   "value": "19.3",
+   "detail": "تذبذب منخفض: Mean reversion أرجح",
    "extra": "الحدود 20 / 25",
-   "tone": "warn",
-   "as_of": "2026-11-30"
+   "tone": "ok",
+   "as_of": "2026-12-01"
   },
   {
    "key": "real10",
@@ -49,20 +49,20 @@
   {
    "key": "leadership",
    "title": "قيادة NQ مقابل ES (20 يوماً)",
-   "value": "-1.59%",
-   "detail": "S&P يقود: دوران بعيداً عن النمو",
+   "value": "+0.16%",
+   "detail": "تكافؤ",
    "extra": "نسبة NDX/SPX",
-   "tone": "warn",
-   "as_of": "2026-11-30"
+   "tone": "neutral",
+   "as_of": "2026-12-01"
   },
   {
    "key": "credit",
    "title": "الائتمان (High Yield OAS)",
-   "value": "3.60%",
+   "value": "3.51%",
    "detail": "لا ضغط ائتماني",
    "extra": "الحد 5.0%",
    "tone": "ok",
-   "as_of": "2026-11-30"
+   "as_of": "2026-12-01"
   }
  ],
  "limit_levels": {
