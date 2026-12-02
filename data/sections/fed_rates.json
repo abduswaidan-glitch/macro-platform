@@ -1,7 +1,7 @@
 {
  "section": "fed_rates",
  "title": "الفيدرالي والفائدة",
- "collected_at": "2026-12-01T17:08:12Z",
+ "collected_at": "2026-12-02T10:44:20Z",
  "ok": true,
  "available": 7,
  "total": 7,
@@ -13,32 +13,20 @@
    "freq": "D",
    "transform": "level",
    "unit": "%",
-   "last": 3.88,
+   "last": 3.89,
    "prev": 3.88,
-   "change": 0.0,
-   "z5": -0.0,
-   "pct5": 41.8,
-   "as_of": "2026-11-27",
-   "age_days": 4,
+   "change": 0.01,
+   "z5": 0.0,
+   "pct5": 42.5,
+   "as_of": "2026-11-30",
+   "age_days": 2,
    "state": "ok",
    "issues": [],
-   "source_as_of": "2026-11-27",
+   "source_as_of": "2026-11-30",
    "unavailable": null,
    "momentum": null,
    "revisions": [],
    "recent": [
-    [
-     "2026-11-20",
-     3.88
-    ],
-    [
-     "2026-11-21",
-     3.88
-    ],
-    [
-     "2026-11-22",
-     3.88
-    ],
     [
      "2026-11-23",
      3.88
@@ -58,6 +46,18 @@
     [
      "2026-11-27",
      3.88
+    ],
+    [
+     "2026-11-28",
+     3.88
+    ],
+    [
+     "2026-11-29",
+     3.88
+    ],
+    [
+     "2026-11-30",
+     3.89
     ]
    ]
   },
@@ -68,24 +68,20 @@
    "freq": "D",
    "transform": "level",
    "unit": "%",
-   "last": 4.69,
-   "prev": 4.61,
-   "change": 0.08,
-   "z5": 0.84,
-   "pct5": 82.3,
-   "as_of": "2026-11-27",
-   "age_days": 4,
+   "last": 4.74,
+   "prev": 4.69,
+   "change": 0.05,
+   "z5": 0.9,
+   "pct5": 85.6,
+   "as_of": "2026-11-30",
+   "age_days": 2,
    "state": "ok",
    "issues": [],
-   "source_as_of": "2026-11-27",
+   "source_as_of": "2026-11-30",
    "unavailable": null,
    "momentum": null,
    "revisions": [],
    "recent": [
-    [
-     "2026-11-17",
-     4.8
-    ],
     [
      "2026-11-18",
      4.8
@@ -113,6 +109,10 @@
     [
      "2026-11-27",
      4.69
+    ],
+    [
+     "2026-11-30",
+     4.74
     ]
    ]
   },
@@ -123,24 +123,20 @@
    "freq": "D",
    "transform": "level",
    "unit": "%",
-   "last": 4.94,
-   "prev": 4.85,
-   "change": 0.09,
-   "z5": 1.29,
-   "pct5": 96.5,
-   "as_of": "2026-11-27",
-   "age_days": 4,
+   "last": 4.93,
+   "prev": 4.94,
+   "change": -0.01,
+   "z5": 1.28,
+   "pct5": 96.2,
+   "as_of": "2026-11-30",
+   "age_days": 2,
    "state": "ok",
    "issues": [],
-   "source_as_of": "2026-11-27",
+   "source_as_of": "2026-11-30",
    "unavailable": null,
    "momentum": null,
    "revisions": [],
    "recent": [
-    [
-     "2026-11-17",
-     5.1
-    ],
     [
      "2026-11-18",
      5.07
@@ -168,6 +164,10 @@
     [
      "2026-11-27",
      4.94
+    ],
+    [
+     "2026-11-30",
+     4.93
     ]
    ]
   },
@@ -184,7 +184,7 @@
    "z5": 0.32,
    "pct5": 51.9,
    "as_of": "2026-11-30",
-   "age_days": 1,
+   "age_days": 2,
    "state": "ok",
    "issues": [],
    "source_as_of": "2026-11-30",
@@ -233,24 +233,20 @@
    "freq": "D",
    "transform": "level",
    "unit": "%",
-   "last": 2.79,
-   "prev": 2.73,
-   "change": 0.06,
-   "z5": 1.41,
-   "pct5": 98.3,
-   "as_of": "2026-11-27",
-   "age_days": 4,
+   "last": 2.78,
+   "prev": 2.79,
+   "change": -0.01,
+   "z5": 1.4,
+   "pct5": 98.1,
+   "as_of": "2026-11-30",
+   "age_days": 2,
    "state": "ok",
    "issues": [],
-   "source_as_of": "2026-11-27",
+   "source_as_of": "2026-11-30",
    "unavailable": null,
    "momentum": null,
    "revisions": [],
    "recent": [
-    [
-     "2026-11-17",
-     2.89
-    ],
     [
      "2026-11-18",
      2.88
@@ -278,6 +274,10 @@
     [
      "2026-11-27",
      2.79
+    ],
+    [
+     "2026-11-30",
+     2.78
     ]
    ]
   },
@@ -294,7 +294,7 @@
    "z5": -1.33,
    "pct5": 3.8,
    "as_of": "2026-11-30",
-   "age_days": 1,
+   "age_days": 2,
    "state": "ok",
    "issues": [],
    "source_as_of": "2026-11-30",
@@ -349,7 +349,7 @@
    "z5": 0.95,
    "pct5": 93.1,
    "as_of": "2026-11-25",
-   "age_days": 6,
+   "age_days": 7,
    "state": "ok",
    "issues": [],
    "source_as_of": "2026-11-25",
@@ -403,7 +403,7 @@
   {
    "key": "real10",
    "title": "العائد الحقيقي 10Y",
-   "value": "2.79%",
+   "value": "2.78%",
    "detail": "تشديد نقدي حقيقي (أعلى من 2%)",
    "tone": "warn"
   },
@@ -425,31 +425,31 @@
     "id": "DFF",
     "kind": "new_observation",
     "prev": 3.88,
-    "now": 3.88,
+    "now": 3.89,
     "prev_as_of": "2026-11-12",
-    "now_as_of": "2026-11-27",
+    "now_as_of": "2026-11-30",
     "pct5_prev": 41.8,
-    "pct5_now": 41.8
+    "pct5_now": 42.5
    },
    {
     "id": "DGS2",
     "kind": "new_observation",
     "prev": 4.86,
-    "now": 4.69,
+    "now": 4.74,
     "prev_as_of": "2026-11-12",
-    "now_as_of": "2026-11-27",
+    "now_as_of": "2026-11-30",
     "pct5_prev": 90.7,
-    "pct5_now": 82.3
+    "pct5_now": 85.6
    },
    {
     "id": "DGS10",
     "kind": "new_observation",
     "prev": 5.1,
-    "now": 4.94,
+    "now": 4.93,
     "prev_as_of": "2026-11-12",
-    "now_as_of": "2026-11-27",
+    "now_as_of": "2026-11-30",
     "pct5_prev": 98.6,
-    "pct5_now": 96.5
+    "pct5_now": 96.2
    },
    {
     "id": "T10Y2Y",
@@ -465,11 +465,11 @@
     "id": "DFII10",
     "kind": "new_observation",
     "prev": 2.86,
-    "now": 2.79,
+    "now": 2.78,
     "prev_as_of": "2026-11-12",
-    "now_as_of": "2026-11-27",
+    "now_as_of": "2026-11-30",
     "pct5_prev": 99.1,
-    "pct5_now": 98.3
+    "pct5_now": 98.1
    },
    {
     "id": "T10YIE",

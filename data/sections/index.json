@@ -1,47 +1,47 @@
 {
- "collected_at": "2026-12-01T17:08:12Z",
- "ny_date": "2026-12-01",
- "trigger": "report_run",
- "run_id": "46699457380",
+ "collected_at": "2026-12-02T10:44:20Z",
+ "ny_date": "2026-12-02",
+ "trigger": "data_run",
+ "run_id": "46864119716",
  "sections": {
   "growth": {
    "ok": true,
-   "collected_at": "2026-12-01T17:08:12Z",
+   "collected_at": "2026-12-02T10:44:20Z",
    "available": 5,
    "total": 5,
    "error": null
   },
   "inflation": {
    "ok": true,
-   "collected_at": "2026-12-01T17:08:12Z",
+   "collected_at": "2026-12-02T10:44:20Z",
    "available": 3,
    "total": 3,
    "error": null
   },
   "labor": {
    "ok": true,
-   "collected_at": "2026-12-01T17:08:12Z",
+   "collected_at": "2026-12-02T10:44:20Z",
    "available": 6,
    "total": 6,
    "error": null
   },
   "fed_rates": {
    "ok": true,
-   "collected_at": "2026-12-01T17:08:12Z",
+   "collected_at": "2026-12-02T10:44:20Z",
    "available": 7,
    "total": 7,
    "error": null
   },
   "financial": {
    "ok": true,
-   "collected_at": "2026-12-01T17:08:12Z",
+   "collected_at": "2026-12-02T10:44:20Z",
    "available": 9,
    "total": 9,
    "error": null
   },
   "markets": {
    "ok": true,
-   "collected_at": "2026-12-01T17:08:12Z",
+   "collected_at": "2026-12-02T10:44:20Z",
    "available": null,
    "total": null,
    "error": null
