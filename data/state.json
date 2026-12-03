@@ -1,13 +1,13 @@
 {
  "ai_last_date": "2026-11-16",
  "collection": {
-  "ny_date": "2026-12-02",
-  "collected_at": "2026-12-02T17:04:20Z",
-  "collected_ny": "12:04",
+  "ny_date": "2026-12-03",
+  "collected_at": "2026-12-03T13:48:41Z",
+  "collected_ny": "08:48",
   "fresh": true,
   "sections_ok": 6,
   "total": 6,
-  "trigger": "report_run"
+  "trigger": "pre_report_collection"
  },
  "ai_attempts": [
   {

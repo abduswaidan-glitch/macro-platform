@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-02T17:04:20Z",
+ "generated": "2026-12-03T13:48:41Z",
  "market_relative": {
-  "as_of": "2026-12-01",
-  "d5": 0.586,
-  "d10": 1.37,
-  "d20": 0.157
+  "as_of": "2026-12-02",
+  "d5": 1.576,
+  "d10": 0.523,
+  "d20": -0.684
  },
  "leadership_gate": {
   "key": "leadership",
   "title": "قيادة NQ مقابل ES (20 يوماً)",
-  "value": "+0.16%",
-  "detail": "تكافؤ",
+  "value": "-0.68%",
+  "detail": "S&P يقود: دوران بعيداً عن النمو",
   "extra": "نسبة NDX/SPX",
-  "tone": "neutral",
-  "as_of": "2026-12-01"
+  "tone": "warn",
+  "as_of": "2026-12-02"
  }
 }
