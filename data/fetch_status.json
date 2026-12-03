@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-03T14:59:30Z",
+ "fetched_utc": "2026-12-03T17:03:14Z",
  "series": {
   "GDPC1": {
    "state": "ok",
@@ -179,9 +179,15 @@
      "date": "2026-11-14",
      "old": 203000.0,
      "new": 202000.0
+    },
+    {
+     "detected_utc": "2026-12-03T17:03:18Z",
+     "date": "2026-11-21",
+     "old": 189000.0,
+     "new": 191000.0
     }
    ],
-   "last_new_obs_utc": "2026-11-25T13:48:39Z"
+   "last_new_obs_utc": "2026-12-03T17:03:14Z"
   },
   "CCSA": {
    "state": "ok",
@@ -198,9 +204,15 @@
      "date": "2026-11-07",
      "old": 1763000.0,
      "new": 1792000.0
+    },
+    {
+     "detected_utc": "2026-12-03T17:03:19Z",
+     "date": "2026-11-14",
+     "old": 1697000.0,
+     "new": 1686000.0
     }
    ],
-   "last_new_obs_utc": "2026-11-25T13:48:39Z"
+   "last_new_obs_utc": "2026-12-03T17:03:14Z"
   },
   "JTSJOL": {
    "state": "ok",
@@ -316,7 +328,7 @@
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-02T17:04:20Z"
+   "last_new_obs_utc": "2026-12-03T17:03:14Z"
   },
   "VIXCLS": {
    "state": "ok",
@@ -358,13 +370,13 @@
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-03T14:59:30Z"
+   "last_new_obs_utc": "2026-12-03T17:03:14Z"
   },
   "SP500": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-03T14:59:30Z"
+   "last_new_obs_utc": "2026-12-03T17:03:14Z"
   }
  },
  "extra_warnings": []
