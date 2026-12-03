@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-03T13:48:41Z",
+ "fetched_utc": "2026-12-03T14:59:30Z",
  "series": {
   "GDPC1": {
    "state": "ok",
@@ -322,7 +322,7 @@
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-02T17:04:20Z"
+   "last_new_obs_utc": "2026-12-03T14:59:30Z"
   },
   "DTWEXBGS": {
    "state": "ok",
@@ -358,13 +358,13 @@
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-03T13:48:41Z"
+   "last_new_obs_utc": "2026-12-03T14:59:30Z"
   },
   "SP500": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-03T13:48:41Z"
+   "last_new_obs_utc": "2026-12-03T14:59:30Z"
   }
  },
  "extra_warnings": []
