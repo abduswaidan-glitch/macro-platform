@@ -2,12 +2,12 @@
  "ai_last_date": "2026-11-16",
  "collection": {
   "ny_date": "2026-12-04",
-  "collected_at": "2026-12-04T13:43:56Z",
-  "collected_ny": "08:43",
+  "collected_at": "2026-12-04T17:07:06Z",
+  "collected_ny": "12:07",
   "fresh": true,
   "sections_ok": 6,
   "total": 6,
-  "trigger": "pre_report_collection"
+  "trigger": "report_run"
  },
  "ai_attempts": [
   {
@@ -564,6 +564,27 @@
    "ok": false,
    "failure_class": "retryable",
    "reason": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chgp3fAfpHF2Rk7m2oSvG, path: /v1/messages, type: invali",
+   "warnings": 0,
+   "model_requested": "claude-opus-5-5",
+   "model_served": null,
+   "stop_reason": null,
+   "usage": "unknown (request failed or stream interrupted; may still be billed)",
+   "cost_estimate": null,
+   "market": null,
+   "inputs_source": null,
+   "cost_total": null
+  },
+  {
+   "ny_date": "2026-12-04",
+   "attempt": "2",
+   "scheduled_for": "12:00 America/New_York",
+   "run_id": "47383394553",
+   "started_at": "2026-12-04T17:07:13Z",
+   "finished_at": "2026-12-04T17:07:14Z",
+   "duration_s": 1.5,
+   "ok": false,
+   "failure_class": "retryable",
+   "reason": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chh3z5timwQkrnhdbaGvG, path: /v1/messages, type: invali",
    "warnings": 0,
    "model_requested": "claude-opus-5-5",
    "model_served": null,

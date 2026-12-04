@@ -1,7 +1,7 @@
 {
  "section": "growth",
  "title": "النمو",
- "collected_at": "2026-12-04T13:43:56Z",
+ "collected_at": "2026-12-04T17:07:06Z",
  "ok": true,
  "available": 5,
  "total": 5,
@@ -367,7 +367,19 @@
   }
  ],
  "signals": [],
- "released_today_not_in_platform_data": [],
+ "released_today_not_in_platform_data": [
+  {
+   "event": "Prelim UoM Consumer Sentiment",
+   "time_utc": "2026-12-04T15:00:00Z",
+   "time_ny": "10:00",
+   "series_not_updated": [
+    {
+     "id": "UMCSENT",
+     "platform_as_of": "2026-10-01"
+    }
+   ]
+  }
+ ],
  "changes_since_previous_report": {
   "available": true,
   "previous_ny_date": "2026-11-16",

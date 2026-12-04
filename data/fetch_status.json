@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-04T13:43:56Z",
+ "fetched_utc": "2026-12-04T17:07:06Z",
  "series": {
   "GDPC1": {
    "state": "ok",
@@ -155,14 +155,27 @@
   "PAYEMS": {
    "state": "ok",
    "issues": [],
-   "revisions": [],
-   "last_new_obs_utc": null
+   "revisions": [
+    {
+     "detected_utc": "2026-12-04T17:07:08Z",
+     "date": "2026-09-01",
+     "old": 159128.0,
+     "new": 159071.0
+    },
+    {
+     "detected_utc": "2026-12-04T17:07:08Z",
+     "date": "2026-10-01",
+     "old": 159293.0,
+     "new": 159215.0
+    }
+   ],
+   "last_new_obs_utc": "2026-12-04T17:07:06Z"
   },
   "UNRATE": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": null
+   "last_new_obs_utc": "2026-12-04T17:07:06Z"
   },
   "ICSA": {
    "state": "ok",
@@ -230,8 +243,21 @@
   "CES0500000003": {
    "state": "ok",
    "issues": [],
-   "revisions": [],
-   "last_new_obs_utc": "2026-11-14T19:49:56Z"
+   "revisions": [
+    {
+     "detected_utc": "2026-12-04T17:07:09Z",
+     "date": "2026-09-01",
+     "old": 37.86,
+     "new": 37.88
+    },
+    {
+     "detected_utc": "2026-12-04T17:07:09Z",
+     "date": "2026-10-01",
+     "old": 38.0,
+     "new": 38.02
+    }
+   ],
+   "last_new_obs_utc": "2026-12-04T17:07:06Z"
   },
   "DFF": {
    "state": "ok",
@@ -328,13 +354,13 @@
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-03T17:03:14Z"
+   "last_new_obs_utc": "2026-12-04T17:07:06Z"
   },
   "VIXCLS": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-03T14:59:30Z"
+   "last_new_obs_utc": "2026-12-04T17:07:06Z"
   },
   "DTWEXBGS": {
    "state": "ok",
@@ -370,13 +396,13 @@
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-04T13:43:56Z"
+   "last_new_obs_utc": "2026-12-04T17:07:06Z"
   },
   "SP500": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-04T13:43:56Z"
+   "last_new_obs_utc": "2026-12-04T17:07:06Z"
   }
  },
  "extra_warnings": []
