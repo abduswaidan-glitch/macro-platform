@@ -1,10 +1,10 @@
 {
  "ai_last_date": "2026-11-16",
  "collection": {
-  "ny_date": "2026-12-03",
-  "collected_at": "2026-12-03T18:49:17Z",
-  "collected_ny": "13:49",
-  "fresh": true,
+  "ny_date": "2026-12-04",
+  "collected_at": "2026-12-04T10:38:58Z",
+  "collected_ny": "05:38",
+  "fresh": false,
   "sections_ok": 6,
   "total": 6,
   "trigger": "data_run"

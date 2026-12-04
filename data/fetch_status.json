@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-03T18:49:17Z",
+ "fetched_utc": "2026-12-04T10:38:58Z",
  "series": {
   "GDPC1": {
    "state": "ok",
@@ -237,37 +237,37 @@
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-03T13:48:41Z"
+   "last_new_obs_utc": "2026-12-04T10:38:58Z"
   },
   "DGS2": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-03T13:48:41Z"
+   "last_new_obs_utc": "2026-12-04T10:38:58Z"
   },
   "DGS10": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-03T13:48:41Z"
+   "last_new_obs_utc": "2026-12-04T10:38:58Z"
   },
   "T10Y2Y": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-03T13:48:41Z"
+   "last_new_obs_utc": "2026-12-04T10:38:58Z"
   },
   "DFII10": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-03T13:48:41Z"
+   "last_new_obs_utc": "2026-12-04T10:38:58Z"
   },
   "T10YIE": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-03T13:48:41Z"
+   "last_new_obs_utc": "2026-12-04T10:38:58Z"
   },
   "MORTGAGE30US": {
    "state": "ok",
@@ -322,7 +322,7 @@
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-11-28T00:32:47Z"
+   "last_new_obs_utc": "2026-12-04T10:38:58Z"
   },
   "BAMLH0A0HYM2": {
    "state": "ok",
@@ -370,13 +370,13 @@
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-03T18:49:17Z"
+   "last_new_obs_utc": "2026-12-04T10:38:58Z"
   },
   "SP500": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-03T18:49:17Z"
+   "last_new_obs_utc": "2026-12-04T10:38:58Z"
   }
  },
  "extra_warnings": []

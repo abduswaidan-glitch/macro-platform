@@ -1,7 +1,7 @@
 {
  "section": "markets",
  "title": "Market Gates",
- "collected_at": "2026-12-03T18:49:17Z",
+ "collected_at": "2026-12-04T10:38:58Z",
  "ok": true,
  "relative_performance": {
   "as_of": "2026-12-02",
@@ -13,11 +13,11 @@
   {
    "key": "us10y",
    "title": "بوابة العائد 10Y",
-   "value": "5.06%",
-   "detail": "فوق الحد 4.50% بـ+56 bp: ضغط على تقييمات NQ",
-   "extra": "أسبوع: +14 bp",
+   "value": "5.07%",
+   "detail": "فوق الحد 4.50% بـ+57 bp: ضغط على تقييمات NQ",
+   "extra": "أسبوع: +16 bp",
    "tone": "bad",
-   "as_of": "2026-12-01"
+   "as_of": "2026-12-02"
   },
   {
    "key": "vix",
@@ -31,20 +31,20 @@
   {
    "key": "real10",
    "title": "العائد الحقيقي 10Y",
-   "value": "2.88%",
+   "value": "2.91%",
    "detail": "مقيِّد لأسهم النمو",
    "extra": "الحد 2.00%",
    "tone": "warn",
-   "as_of": "2026-12-01"
+   "as_of": "2026-12-02"
   },
   {
    "key": "pricing",
    "title": "تسعير الفيدرالي (2Y − FF)",
-   "value": "+95 bp",
+   "value": "+97 bp",
    "detail": "السوق يسعّر رفعاً للفائدة",
-   "extra": "2Y 4.84% · FF 3.89%",
+   "extra": "2Y 4.86% · FF 3.89%",
    "tone": "neutral",
-   "as_of": "2026-12-01"
+   "as_of": "2026-12-02"
   },
   {
    "key": "leadership",
