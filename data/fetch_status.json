@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-04T10:38:58Z",
+ "fetched_utc": "2026-12-04T13:43:56Z",
  "series": {
   "GDPC1": {
    "state": "ok",
@@ -370,13 +370,13 @@
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-04T10:38:58Z"
+   "last_new_obs_utc": "2026-12-04T13:43:56Z"
   },
   "SP500": {
    "state": "ok",
    "issues": [],
    "revisions": [],
-   "last_new_obs_utc": "2026-12-04T10:38:58Z"
+   "last_new_obs_utc": "2026-12-04T13:43:56Z"
   }
  },
  "extra_warnings": []
